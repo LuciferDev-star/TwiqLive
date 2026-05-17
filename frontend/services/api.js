@@ -1,5 +1,5 @@
 /** Backend host — use your PC LAN IP (same as Expo QR host). */
-export const API_BASE = "http://192.168.0.104:5000";
+export const API_BASE = "https://twiq.onrender.com";
 export const BASE_URL = `${API_BASE}/api`;
 
 const fetchJson = async (endpoint) => {

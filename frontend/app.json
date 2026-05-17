@@ -9,6 +9,16 @@
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "assetBundlePatterns": ["**/*"]
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "16c7ed6b-0541-41a6-898a-eded28da0f99"
+      }
+    },
+    "android": {
+      "package": "com.luciferdevstart.tradinginsight"
+    }
   }
 }
