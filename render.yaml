@@ -1,0 +1,25 @@
+# Optional: Render Dashboard → New → Blueprint → connect TwiqLive repo
+services:
+  - type: web
+    name: twiq-live-oi
+    runtime: python
+    rootDir: live-oi-app/backend
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: ENVIRONMENT
+        value: production
+      - key: DEBUG
+        value: "false"
+
+  - type: web
+    name: twiq-api
+    runtime: node
+    rootDir: backend-app
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
